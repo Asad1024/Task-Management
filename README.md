@@ -129,14 +129,14 @@ NEXT_PUBLIC_API_URL=http://localhost:5000/api
 
 ### View Database
 ```sql
-SELECT * FROM Users;
-SELECT * FROM Tasks;
+SELECT * FROM User;
+SELECT * FROM Task;
 ```
 
 ### Clear All Data
 ```sql
-DELETE FROM Tasks;
-DELETE FROM Users;
+DELETE FROM Task;
+DELETE FROM User;
 ```
 
 ---
