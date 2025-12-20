@@ -95,7 +95,7 @@ You should see: `✅ Server running on port 5000`
 Open a **new terminal** (keep backend running), then:
 
 ```bash
-cd frontend
+cd Task-Management/frontend
 npm install
 ```
 
