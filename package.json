@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Task Management App - Frontend & Backend",
   "scripts": {
-    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "dev": "concurrently --raw \"npm run backend\" \"npm run frontend\"",
     "backend": "cd backend && npm run dev",
     "frontend": "cd frontend && npm run dev"
   },
