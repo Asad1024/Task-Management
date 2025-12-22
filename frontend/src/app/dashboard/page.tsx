@@ -187,6 +187,7 @@ export default function DashboardPage() {
   return (
     <>
       {isCreating && <FullPageLoader />}
+      {isEditing && <FullPageLoader />}
       <DeleteModal
         isOpen={deleteModal.isOpen}
         onClose={cancelDelete}
